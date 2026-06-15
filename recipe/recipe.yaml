@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.9"
-  version: "1.7.0"
+  version: "1.8.0"
 
 package:
   name: nmcli
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/nmcli/nmcli-${{ version }}.tar.gz
-  sha256: 4fb17b6c33d276a264a27b7109fa1d70987570536fa8852b51830f9f7732f982
+  sha256: 608dd5ecb9db5052b5401d7623eaf5c0eb40e4d11a5fcca7f76cd9205756872f
 
 build:
   number: 0
